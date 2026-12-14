@@ -6,7 +6,7 @@
   the Python unit tests on versions 3.7, 3.8, 3.9 and 3.10 using a matrix.
 - **Scheduled build:** Checks out the code and prints a completion message
   daily at midnight UTC (`0 0 * * *`). It can also be started manually from the
-  Actions tab.
+  Actions tab, or by pushing changes to its workflow file on `main`.
 
 See [solution.md](solution.md) for the instructions for both parts.
 

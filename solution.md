@@ -89,6 +89,11 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/scheduled.yml
 
 jobs:
   scheduled-build:
@@ -103,8 +108,9 @@ jobs:
 
 The cron expression schedules the workflow daily at midnight UTC. Scheduled
 workflows run from the default branch and GitHub may delay a scheduled run.
-The `workflow_dispatch` event also allows a manual run from the Actions tab.
-Check the run logs for `Scheduled build completed successfully!`.
+The `workflow_dispatch` event also allows a manual run from the Actions tab,
+and changes to this workflow file on `main` trigger a verification run. Check
+the run logs for `Scheduled build completed successfully!`.
 
 ### Task 4: Matrix builds
 
