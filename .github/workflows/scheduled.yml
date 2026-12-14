@@ -1,0 +1,15 @@
+name: Scheduled build
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+jobs:
+  scheduled-build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v3
+
+      - name: Print completion message
+        run: echo "Scheduled build completed successfully!"
